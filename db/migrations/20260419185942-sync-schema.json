@@ -1,0 +1,18 @@
+{
+  "id": "20260419185942-sync-schema",
+  "name": "sync-schema",
+  "alias": "main",
+  "databaseType": "mongodb",
+  "createdAt": "2026-04-19T18:59:42.313Z",
+  "dryRunDefault": true,
+  "summary": {
+    "createModel": 0,
+    "dropModel": 0,
+    "addField": 0,
+    "dropField": 0,
+    "alterNullability": 0,
+    "alterType": 0
+  },
+  "up": [],
+  "down": []
+}

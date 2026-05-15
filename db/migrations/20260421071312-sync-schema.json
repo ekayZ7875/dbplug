@@ -1,0 +1,80 @@
+{
+  "id": "20260421071312-sync-schema",
+  "name": "sync-schema",
+  "alias": "main",
+  "databaseType": "postgresql",
+  "createdAt": "2026-04-21T07:13:12.240Z",
+  "dryRunDefault": true,
+  "summary": {
+    "createModel": 4,
+    "dropModel": 0,
+    "addField": 0,
+    "dropField": 0,
+    "alterNullability": 0,
+    "alterType": 0
+  },
+  "up": [
+    {
+      "type": "create_table",
+      "table": "users",
+      "fields": {
+        "fields": {
+          "type": "string",
+          "nullable": true,
+          "primaryKey": false
+        }
+      }
+    },
+    {
+      "type": "create_table",
+      "table": "projects",
+      "fields": {
+        "fields": {
+          "type": "string",
+          "nullable": true,
+          "primaryKey": false
+        }
+      }
+    },
+    {
+      "type": "create_table",
+      "table": "tasks",
+      "fields": {
+        "fields": {
+          "type": "string",
+          "nullable": true,
+          "primaryKey": false
+        }
+      }
+    },
+    {
+      "type": "create_table",
+      "table": "audit_logs",
+      "fields": {
+        "fields": {
+          "type": "string",
+          "nullable": true,
+          "primaryKey": false
+        }
+      }
+    }
+  ],
+  "down": [
+    {
+      "type": "drop_table",
+      "table": "audit_logs"
+    },
+    {
+      "type": "drop_table",
+      "table": "tasks"
+    },
+    {
+      "type": "drop_table",
+      "table": "projects"
+    },
+    {
+      "type": "drop_table",
+      "table": "users"
+    }
+  ]
+}

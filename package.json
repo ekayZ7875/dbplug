@@ -1,0 +1,51 @@
+{
+  "name": "dbplug",
+  "version": "2.2.1",
+  "description": "Databases as Packages - beginner-friendly backend infra CLI",
+  "type": "module",
+  "bin": {
+    "dbplug": "bin/dbplug.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "start": "node ./bin/dbplug.js --help",
+    "dev": "node ./bin/dbplug.js",
+    "test": "node --test",
+    "test:smoke": "node ./bin/dbplug.js --help && node ./bin/dbplug.js --version",
+    "pack:check": "npm pack --dry-run"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "database",
+    "cli",
+    "mongodb",
+    "postgresql",
+    "mysql",
+    "backend"
+  ],
+  "author": "Eklavya Singh Parihar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.16.0",
+    "mysql2": "^3.14.0",
+    "ora": "^8.1.1",
+    "pg": "^8.14.1",
+    "picocolors": "^1.1.1",
+    "prompts": "^2.4.2",
+    "zod": "^3.23.8"
+  }
+}

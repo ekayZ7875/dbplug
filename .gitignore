@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+.env.staging.local
+.env.production.local
+db/dbplug.config.json
+db/data-migrations/
+db/introspection/
+docs/db-introspection/
+db/migrations/.migration-state.json
